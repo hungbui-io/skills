@@ -8,7 +8,7 @@ A load is ready for the rest of the chain only when it can name its schema, its 
 
 ## When to reach for it
 
-Type `/data-ingestion`, or the [agent](https://www.aihero.dev/ai-coding-dictionary/agent) reaches for it when a task fits.
+The old `/data-ingestion` command is retired. Use `building-ingestion-pipelines` for ingestion work. The training-specific material now lives in its [training-ingest pack](../../skills/engineering/building-ingestion-pipelines/absorbed/training-ingest/SKILL.md).
 
 Reach for this when new data has to enter the ML path. A quality gate on a batch that is already landed is [data-validation](https://aihero.dev/skills-data-validation).
 

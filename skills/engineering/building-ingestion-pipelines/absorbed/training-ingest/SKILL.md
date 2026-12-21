@@ -1,5 +1,5 @@
 ---
-name: data-ingestion
+name: training-ingest
 description: >
   Design and implement data ingestion pipelines for ML workflows. Covers batch ingestion from CSV, Parquet, JSON, Avro,
   databases (PostgreSQL, MySQL, BigQuery), and cloud storage (S3, GCS, Azure Blob), streaming ingestion with Kafka,
@@ -14,7 +14,7 @@ metadata:
   version: "1.0"
   category: mlops
   credits:
-    skill: data-ingestion
+    skill: training-ingest
     author: timwukp
     organisation: timwukp
     url: "https://github.com/timwukp/MLOps-agent-skills"

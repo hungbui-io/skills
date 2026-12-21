@@ -1,0 +1,219 @@
+{
+  "schema": 1,
+  "sources": {
+    "SP": {
+      "repository": "obra/superpowers",
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7"
+    },
+    "AN": {
+      "repository": "anthropics/skills",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0"
+    }
+  },
+  "entries": [
+    {
+      "id": "SP01",
+      "name": "brainstorming",
+      "usage": "reference-only",
+      "target": "grill-with-docs"
+    },
+    {
+      "id": "SP02",
+      "name": "diagnosing-superpowers",
+      "usage": "reference-only",
+      "target": "retro"
+    },
+    {
+      "id": "SP03",
+      "name": "dispatching-parallel-agents",
+      "usage": "reference-only",
+      "target": "implement-spec"
+    },
+    {
+      "id": "SP04",
+      "name": "executing-plans",
+      "usage": "reference-only",
+      "target": "implement"
+    },
+    {
+      "id": "SP05",
+      "name": "finishing-a-development-branch",
+      "usage": "reference-only",
+      "target": "git-workflow-and-versioning"
+    },
+    {
+      "id": "SP06",
+      "name": "receiving-code-review",
+      "usage": "reference-only",
+      "target": "code-review"
+    },
+    {
+      "id": "SP07",
+      "name": "requesting-code-review",
+      "usage": "reference-only",
+      "target": "code-review"
+    },
+    {
+      "id": "SP08",
+      "name": "subagent-driven-development",
+      "usage": "reference-only",
+      "target": "implement-spec"
+    },
+    {
+      "id": "SP09",
+      "name": "systematic-debugging",
+      "usage": "reference-only",
+      "target": "diagnosing-bugs"
+    },
+    {
+      "id": "SP10",
+      "name": "test-driven-development",
+      "usage": "reference-only",
+      "target": "tdd"
+    },
+    {
+      "id": "SP11",
+      "name": "using-git-worktrees",
+      "usage": "reference-only",
+      "target": "git-workflow-and-versioning"
+    },
+    {
+      "id": "SP12",
+      "name": "using-superpowers",
+      "usage": "reference-only",
+      "target": "ask-matt"
+    },
+    {
+      "id": "SP13",
+      "name": "verification-before-completion",
+      "usage": "reference-only",
+      "target": "downstream verification"
+    },
+    {
+      "id": "SP14",
+      "name": "writing-plans",
+      "usage": "reference-only",
+      "target": "to-spec"
+    },
+    {
+      "id": "SP15",
+      "name": "writing-skills",
+      "usage": "reference-only",
+      "target": "writing-for-agents"
+    },
+    {
+      "id": "AN01",
+      "name": "academy-guide",
+      "usage": "reference-only",
+      "target": "deferred"
+    },
+    {
+      "id": "AN02",
+      "name": "algorithmic-art",
+      "usage": "reference-only",
+      "target": "creative"
+    },
+    {
+      "id": "AN03",
+      "name": "brand-guidelines",
+      "usage": "reference-only",
+      "target": "frontend-ui-engineering"
+    },
+    {
+      "id": "AN04",
+      "name": "canvas-design",
+      "usage": "reference-only",
+      "target": "creative"
+    },
+    {
+      "id": "AN05",
+      "name": "claude-api",
+      "usage": "reference-only",
+      "target": "provider-anthropic"
+    },
+    {
+      "id": "AN06",
+      "name": "discernment-nudge",
+      "usage": "reference-only",
+      "target": "code-review"
+    },
+    {
+      "id": "AN07",
+      "name": "doc-coauthoring",
+      "usage": "reference-only",
+      "target": "engineering-additions"
+    },
+    {
+      "id": "AN08",
+      "name": "docx",
+      "usage": "reference-only",
+      "target": "documents"
+    },
+    {
+      "id": "AN09",
+      "name": "frontend-design",
+      "usage": "reference-only",
+      "target": "frontend-ui-engineering"
+    },
+    {
+      "id": "AN10",
+      "name": "internal-comms",
+      "usage": "reference-only",
+      "target": "doc-coauthoring"
+    },
+    {
+      "id": "AN11",
+      "name": "mcp-builder",
+      "usage": "reference-only",
+      "target": "engineering-additions"
+    },
+    {
+      "id": "AN12",
+      "name": "pdf",
+      "usage": "reference-only",
+      "target": "documents"
+    },
+    {
+      "id": "AN13",
+      "name": "pptx",
+      "usage": "reference-only",
+      "target": "documents"
+    },
+    {
+      "id": "AN14",
+      "name": "skill-creator",
+      "usage": "reference-only",
+      "target": "writing-for-agents"
+    },
+    {
+      "id": "AN15",
+      "name": "slack-gif-creator",
+      "usage": "reference-only",
+      "target": "creative"
+    },
+    {
+      "id": "AN16",
+      "name": "theme-factory",
+      "usage": "reference-only",
+      "target": "frontend-ui-engineering"
+    },
+    {
+      "id": "AN17",
+      "name": "web-artifacts-builder",
+      "usage": "reference-only",
+      "target": "prototype"
+    },
+    {
+      "id": "AN18",
+      "name": "webapp-testing",
+      "usage": "reference-only",
+      "target": "browser-testing-with-devtools"
+    },
+    {
+      "id": "AN19",
+      "name": "xlsx",
+      "usage": "reference-only",
+      "target": "documents"
+    }
+  ]
+}
