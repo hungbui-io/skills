@@ -53,3 +53,15 @@ test('upstreams are pinned references only, with one decision per skill', () => 
     }
   }
 });
+
+test('router separates small edits, manual recommendations and provider configuration', () => {
+  const router = read('skills/engineering/ask-matt/SKILL.md');
+  for (const phrase of ['typo', 'explicit invocation', 'model provider', 'MCP server', 'file format']) {
+    assert.ok(router.includes(phrase), phrase);
+  }
+  for (const name of ['experimental-design', 'ml-security']) {
+    const source = read('skills/' + catalog[name].path + '/SKILL.md');
+    const description = source.match(/^description: (.*(?:\n  .*)*)/m)[1];
+    assert.ok(description.length <= 1024, name);
+  }
+});

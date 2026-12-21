@@ -10,7 +10,7 @@ description: >
   ML pipelines, scanning artifacts, detecting or anonymizing PII, threat-modeling an ML system, or
   handling compliance and privacy requirements such as GDPR, CCPA, HIPAA, DPIA, data residency, or
   audit obligations.
-  House boundary: a source-first audit report that does not edit the target is security-audit. Hardening an application feature while you build it is security-and-hardening. This skill is for model-specific threats: adversarial inputs, poisoning, extraction, privacy, and ML supply chain.
+  House boundary: use security-audit for read-only audits and security-and-hardening for application changes. Use this for ML threats.
 license: Apache-2.0
 metadata:
   author: mlops-skills
