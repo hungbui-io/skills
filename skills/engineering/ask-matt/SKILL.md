@@ -6,6 +6,13 @@ disable-model-invocation: true
 
 # Ask Matt
 
+## Choose one starting point
+
+- For a typo or a small local edit, recommend proceeding directly.
+- Recommend a manual workflow and stop for explicit invocation. A specification goes to `/to-spec`. A debt audit goes to a dedicated audit owner if installed, otherwise offer a scoped review. An audit alone never authorizes deletion.
+- For an MCP server or a file format conversion, recommend only a matching installed owner. If none is available, say so and proceed without a skill only when the user requests the work.
+- A coding model name does not select the application's model provider. Preserve the configured gateway and provider unless the task explicitly changes them.
+
 You don't remember every skill, so ask.
 
 Before stating what a skill does or recommending a step be skipped, read that skill's SKILL.md: the summaries here are for orientation only.
